@@ -1,0 +1,12 @@
+scikit-learn
+scipy
+gensim
+pandas
+numpy
+matplotlib
+
+# for bert_reference_*.py (optional, not required to run the main script)
+# transformers
+# torch
+# datasets
+# accelerate

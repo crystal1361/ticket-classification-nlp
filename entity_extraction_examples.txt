@@ -1,0 +1,45 @@
+TEXT: Two-factor authentication isn't sending codes to my Magic Mouse.
+ENTITIES: {'DEVICE': ['Magic Mouse'], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: Can't reach the internal wiki, getting a network timeout error ERR-1999.
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': ['ERR-1999'], 'ROOM': []}
+
+TEXT: My Magic Mouse won't connect to the corporate Wi-Fi network.
+ENTITIES: {'DEVICE': ['Magic Mouse'], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: Received a suspicious phishing email asking for my Final Cut Pro credentials.
+ENTITIES: {'DEVICE': [], 'APP': ['Final Cut Pro'], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: This stopped working, please help when you get a chance.
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: iPad keeps overheating and shutting down randomly.
+ENTITIES: {'DEVICE': ['iPad'], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: Cannot install the Outlook update, getting error code ERR-9697 during installation.
+ENTITIES: {'DEVICE': [], 'APP': ['Outlook'], 'ERROR_CODE': ['ERR-9697'], 'ROOM': []}
+
+TEXT: Something isn't working right, can someone take a look?
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: Received a suspicious phishing email asking for my Keynote credentials.
+ENTITIES: {'DEVICE': [], 'APP': ['Keynote'], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: Can't reach the internal wiki, getting a network timeout error ERR-8412.
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': ['ERR-8412'], 'ROOM': []}
+
+TEXT: Can't reach the internal wiki, getting a network timeout error ERR-8847.
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': ['ERR-8847'], 'ROOM': []}
+
+TEXT: My MacBook Pro won't turn on after the latest update.
+ENTITIES: {'DEVICE': ['MacBook Pro'], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: MacBook Pro keeps overheating and shutting down randomly.
+ENTITIES: {'DEVICE': ['MacBook Pro'], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: Having an issue since this morning, not sure what's going on.
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': [], 'ROOM': []}
+
+TEXT: I forgot my password and the reset link isn't working, error ERR-8972.
+ENTITIES: {'DEVICE': [], 'APP': [], 'ERROR_CODE': ['ERR-8972'], 'ROOM': []}
+

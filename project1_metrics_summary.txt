@@ -1,0 +1,26 @@
+=== Project 1: Ticket Classification & Entity Extraction ===
+
+Dataset size: 760 tickets, 5 categories (includes 60 vague low-signal tickets + 38 noisy labels)
+Train/test split: 608/152
+
+TF-IDF + LogReg: accuracy=0.888, macro-F1=0.886
+word2vec + LogReg: accuracy=0.882, macro-F1=0.880
+
+--- TF-IDF+LogReg classification report ---
+                  precision    recall  f1-score   support
+
+Account & Access       0.94      0.91      0.92        33
+        Hardware       0.88      0.94      0.91        31
+         Network       0.79      0.90      0.84        29
+        Security       0.92      0.76      0.83        29
+        Software       0.93      0.93      0.93        30
+
+        accuracy                           0.89       152
+       macro avg       0.89      0.89      0.89       152
+    weighted avg       0.89      0.89      0.89       152
+
+See entity_extraction_examples.txt for rule-based NER output.
+See bert_reference_finetune.py / bert_reference_ner.py for the
+production BERT versions of classification and NER (require
+internet access to huggingface.co to download pretrained weights,
+which this sandbox does not have).
