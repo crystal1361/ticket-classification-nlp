@@ -1,13 +1,23 @@
 """
-Reference: entity extraction with a pretrained BERT NER model.
+Illustrative only: calling an off-the-shelf pretrained BERT NER model.
 ==================================================================
 NOT executed in this environment (huggingface.co is blocked in this
 sandbox's network allowlist). Run locally/Colab: pip install transformers torch
 
-This is the production upgrade path for the rule-based extract_entities()
-in project1_ticket_classification.py -- a pretrained token-classification
-model instead of a fixed device/app dictionary, so it generalizes to entity
-names it has never seen (new device models, new app names, etc).
+IMPORTANT LIMITATION: dslim/bert-base-NER is fine-tuned on CoNLL-2003 news
+text and only outputs PER/ORG/LOC/MISC labels -- it has no concept of our
+DEVICE/APP/ERROR_CODE/ROOM entities and will not extract them correctly.
+This script exists purely to show the *mechanics* of calling a pretrained
+NER pipeline, not as something usable for this project's actual task.
+
+For a model that actually recognizes our IT-ticket entities, see:
+  - weak_supervision_ner_labels.py: generates BIO-tagged training data for
+    our entity types with no manual annotation (uses the same dictionary +
+    regex logic as extract_entities(), applied at data-generation time so
+    exact entity spans are known).
+  - bert_reference_ner_finetune.py: fine-tunes AutoModelForTokenClassification
+    on that weakly-labeled data -- this is the real production upgrade path
+    for extract_entities(), not this file.
 """
 from transformers import pipeline
 
